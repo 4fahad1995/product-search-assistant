@@ -1,8 +1,10 @@
 .env
 data/raw/
 data/clean/
-Lib
-Scripts
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
 share
 *.duckdb
 *.duckdb.wal
