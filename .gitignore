@@ -9,7 +9,7 @@ share
 *.duckdb
 *.duckdb.wal
 __pycache__/
-.venv/
+.venv*/
 .idea/
 *.ipynb
 .ipynb_checkpoints/
