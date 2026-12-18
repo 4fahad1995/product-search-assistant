@@ -1,0 +1,9 @@
+[
+  {
+    "id": "q09",
+    "question": "cheapest micro USB cable in the catalog",
+    "type": "sql",
+    "correct_product_ids": ["B0B3MQXNFB"],
+    "note": "sort by price, belongs to the SQL agent, not text search"
+  }
+]

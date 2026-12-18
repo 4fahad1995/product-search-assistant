@@ -1,0 +1,240 @@
+[
+  {
+    "id": "q01",
+    "question": "Which HP memory card is 32GB?",
+    "type": "spec",
+    "correct_product_ids": ["B07DJLFMPS"],
+    "note": "checked product_name and about_product"
+  },
+  {
+    "id": "q02",
+    "question": "Which Samsung 5G smartphone has a 6000mAh battery and comes in Mystique Green?",
+    "type": "spec",
+    "correct_product_ids": ["B09TWHTBKQ"],
+    "note": "checked product_name and about_product"
+  },
+  {
+    "id": "q03",
+    "question": "Which 65-inch Sony Bravia 4K Google TV is available in the catalog?",
+    "type": "spec",
+    "correct_product_ids": ["B09WN3SRC7"],
+    "note": "checked product_name and category"
+  },
+  {
+    "id": "q04",
+    "question": "Which Fire-Boltt smartwatch has a 1.96-inch display and 123 sports modes?",
+    "type": "spec",
+    "correct_product_ids": ["B0BP18W8TM"],
+    "note": "checked product_name and about_product"
+  },
+  {
+    "id": "q05",
+    "question": "Which MI power bank offers 20000mAh capacity with 18W fast charging in Sandstone Black?",
+    "type": "spec",
+    "correct_product_ids": ["B08HV83HL3"],
+    "note": "checked product_name and about_product"
+  },
+  {
+    "id": "q06",
+    "question": "a smartwatch with a big display and lots of sports modes",
+    "type": "descriptive",
+    "correct_product_ids": [
+      "B0BF57RN3K",
+      "B0BF54972T",
+      "B0BF563HB4",
+      "B0BF4YBLPX",
+      "B0BF54LXW6",
+      "B0BP18W8TM",
+      "B0B6BLTGTT",
+      "B0BMVWKZ8G",
+      "B0B3MWYCHQ"
+    ],
+    "note": "multi-ID match: smartwatches with >=1.8\" display and >=100 sports modes (Fire-Boltt Ninja Call Pro Plus variants, Gladiator, Ring 3; Noise Pulse 2 Max; Boult Dive+)"
+  },
+  {
+    "id": "q07",
+    "question": "which 65W USB C to C cables are 2 meters long?",
+    "type": "spec",
+    "correct_product_ids": [
+      "B08QSC1XY8",
+      "B09QGZFBPM",
+      "B09QGZM8QB",
+      "B08PSQRW2T",
+      "B08PSVBB2X"
+    ],
+    "note": "multi-ID match: verified all 65W/60W 2M Type-C to Type-C cables across Zoul and Wayona listings"
+  },
+  {
+    "id": "q08",
+    "question": "replacement remote for a Fire TV Stick that has voice control",
+    "type": "descriptive",
+    "correct_product_ids": [
+      "B0BCZCQTJX",
+      "B0BHZCNC4P",
+      "B09TY4MSH3",
+      "B09P8M18QM"
+    ],
+    "note": "multi-ID match: verified all Fire TV Stick replacement remotes with Alexa voice control (excludes B09DDCQFMT which has no voice mention in description and silicone cases)"
+  },
+  {
+    "id": "q09",
+    "question": "cheapest micro USB cable in the catalog",
+    "type": "spec",
+    "correct_product_ids": ["B0B3MQXNFB"],
+    "note": "verified unique: FLiX Flow Micro USB XCD-FPM01 is 57.89, beating B09NHVCHS9 and B09NJN8L25 at 59.0"
+  },
+  {
+    "id": "q10",
+    "question": "Samsung Galaxy M33 5G phone with 8GB RAM",
+    "type": "spec",
+    "correct_product_ids": ["B09TWHTBKQ"],
+    "note": "verified unique: the other two M33 5G listings (B09TWH8YHM, B0B14MR9L1) are 6GB RAM variants"
+  },
+  {
+    "id": "q11",
+    "question": "TV where a buyer said the installation technician arrived drunk",
+    "type": "review",
+    "correct_product_ids": ["B0B9XLX8VR", "B0BC8BQ432"],
+    "note": "multi-ID match: shared review block across VU GloLED 55-inch and 65-inch listings ('Technician from amazon came to my home for installation in drunken mode')"
+  },
+  {
+    "id": "q12",
+    "question": "a 32 inch TV that doesn't come with a table stand in the box",
+    "type": "spec",
+    "correct_product_ids": ["B09F6S8BT6", "B08PV1X771"],
+    "note": "multi-ID match: both Samsung 32-inch Wondertainment TVs explicitly state 'TV Table stand is not included in the box'"
+  },
+  {
+    "id": "q13",
+    "question": "wireless USB adapter that buyers say works out of the box on Ubuntu Linux",
+    "type": "review",
+    "correct_product_ids": ["B008IFXQFU", "B0088TKTY2", "B002SZEOLG"],
+    "note": "multi-ID match: shared TP-Link review mentions 'tried lubuntu 20 and ubuntu 22, it worked out of the box in both'"
+  },
+  {
+    "id": "q14",
+    "question": "phone where a reviewer warned not to install the August security update because of overnight battery drain",
+    "type": "review",
+    "correct_product_ids": ["B07WDK3ZS2", "B07WHSJXLF", "B07WFPMGQQ"],
+    "note": "multi-ID match: shared review across iQOO Z6 Pro 5G variants ('updated to the latest August security patch update and drains battery at the rate of 10 percentage overnight')"
+  },
+  {
+    "id": "q15",
+    "question": "which 43 inch TV has a 30W speaker setup and Dolby Vision?",
+    "type": "spec",
+    "correct_product_ids": ["B09RFC46VP", "B09MJ77786"],
+    "note": "multi-ID match: Redmi X43 (B09RFC46VP) and Mi 5X 43-inch (B09MJ77786) both have 43-inch 4K panels, 30W audio, and Dolby Vision"
+  },
+  {
+    "id": "q16",
+    "question": "a short 25cm braided USB-C cable for a power bank",
+    "type": "descriptive",
+    "correct_product_ids": ["B081FG1QYX", "B081FJWN52"],
+    "note": "multi-ID match: Wayona 0.25M USB-A to USB-C cables in Black and Grey (B08V9C4B1J is Type-C to Type-C)"
+  },
+  {
+    "id": "q17",
+    "question": "protective silicone cover for a Fire TV Stick remote that glows in the dark",
+    "type": "descriptive",
+    "correct_product_ids": ["B09L835C3V", "B09HK9JH4F"],
+    "note": "multi-ID match: both Smashtronics Firestick silicone cover listings mention glow green and glow blue options"
+  },
+  {
+    "id": "q18",
+    "question": "cable where a buyer found green fungus inside the connector",
+    "type": "review",
+    "correct_product_ids": ["B098NS6PVG", "B082LZGK39", "B082LSVT4B"],
+    "note": "multi-ID match: shared Ambrane Unbreakable cable review ('some green colour paste/fungus inside the micro USB connector')"
+  },
+  {
+    "id": "q19",
+    "question": "a 10000mAh power bank that fits in your pocket and charges at 22.5W",
+    "type": "descriptive",
+    "correct_product_ids": ["B08MC57J31"],
+    "note": "verified unique: MI Power Bank Pocket Pro 10000mAh is the only 10000mAh 22.5W model"
+  },
+  {
+    "id": "q20",
+    "question": "which keypad phone comes in rose gold and has wireless FM with recording?",
+    "type": "spec",
+    "correct_product_ids": ["B09JS562TP"],
+    "note": "verified unique: Motorola a10 Rose Gold (B09JS94MBV is Dark Blue)"
+  },
+  {
+    "id": "q21",
+    "question": "an HDMI cable long enough to run 10 meters across a room",
+    "type": "descriptive",
+    "correct_product_ids": ["B0718ZN31Q"],
+    "note": "verified unique: Rts 10 Meters HDMI cable is the longest HDMI cable in the dataset"
+  },
+  {
+    "id": "q22",
+    "question": "smartwatch where a user complained it kept restarting whenever a call came in",
+    "type": "review",
+    "correct_product_ids": ["B0BGSV43WY"],
+    "note": "verified unique: Noise ColorFit Pro 4 Alpha review title ('Don't buy. Keeps restarting everytime a call arrives.')"
+  },
+  {
+    "id": "q23",
+    "question": "budget smartphone under 8000 rupees that reviewers recommend for parents or elders",
+    "type": "review",
+    "correct_product_ids": [
+      "B0BBN4DZBD",
+      "B0BBN56J5H",
+      "B0BBN3WF7V",
+      "B09GFLXVH9",
+      "B09GFM8CGS",
+      "B09GFPN6TP"
+    ],
+    "note": "multi-ID match: Redmi A1 and Redmi 9A Sport variants under ₹8,000 whose reviews specifically recommend them for parents/mothers"
+  },
+  {
+    "id": "q24",
+    "question": "a floor standing tower speaker with an LED display and FM radio",
+    "type": "descriptive",
+    "correct_product_ids": ["B09LRZYBH1"],
+    "note": "verified unique: KRISONS Thunder Speaker is the only tower speaker in the dataset"
+  },
+  {
+    "id": "q25",
+    "question": "car phone mount that clips onto the AC air vent instead of sticking to the windshield",
+    "type": "descriptive",
+    "correct_product_ids": ["B07GNC2592"],
+    "note": "verified unique: Portronics CLAMP X is the only AC-vent car mount; ELV and WeCool C1 use windshield/dashboard suction"
+  },
+  {
+    "id": "q26",
+    "question": "which 50-inch 4K TV has 60W speakers and a 3-year warranty?",
+    "type": "spec",
+    "correct_product_ids": [],
+    "note": "hard-negative / unanswerable check: Acer AR55AR2851UDPRO (B0B997FBZT) has 60W speakers and 3-year warranty, but it is 55 inches, not 50 inches"
+  },
+  {
+    "id": "q27",
+    "question": "iPad stylus pen that turns on and off by double tapping the top",
+    "type": "descriptive",
+    "correct_product_ids": ["B09KGV7WSV"],
+    "note": "verified unique: KINGONE Upgraded Stylus Pen features double-tap on/off; Tukzer styluses are passive disc pens"
+  },
+  {
+    "id": "q28",
+    "question": "tempered glass screen protector for iPhone 14 Pro Max with an alignment tray",
+    "type": "spec",
+    "correct_product_ids": ["B0B23LW7NV"],
+    "note": "verified unique: Spigen EZ Fit for iPhone 14 Pro Max (B095RTJH1M and B0B244R4KB are for 13/13 Pro/14 and 14 Pro)"
+  },
+  {
+    "id": "q29",
+    "question": "a 3.5mm splitter cable to connect a mobile headset with mic to a desktop PC",
+    "type": "descriptive",
+    "correct_product_ids": ["B08BCKN299"],
+    "note": "verified unique: Sounce 2 Male to 1 Female 3.5mm Headphone Mic Audio Y Splitter"
+  },
+  {
+    "id": "q30",
+    "question": "Bluetooth audio transmitter and receiver with a small LCD screen to pair two headphones at once",
+    "type": "descriptive",
+    "correct_product_ids": ["B0978V2CP6"],
+    "note": "verified unique: Cubetek CB-BT27 is the only Bluetooth audio transmitter/receiver in the dataset"
+  }
+]
