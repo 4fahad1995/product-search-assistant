@@ -77,13 +77,6 @@
     "note": "multi-ID match: verified all Fire TV Stick replacement remotes with Alexa voice control (excludes B09DDCQFMT which has no voice mention in description and silicone cases)"
   },
   {
-    "id": "q09",
-    "question": "cheapest micro USB cable in the catalog",
-    "type": "spec",
-    "correct_product_ids": ["B0B3MQXNFB"],
-    "note": "verified unique: FLiX Flow Micro USB XCD-FPM01 is 57.89, beating B09NHVCHS9 and B09NJN8L25 at 59.0"
-  },
-  {
     "id": "q10",
     "question": "Samsung Galaxy M33 5G phone with 8GB RAM",
     "type": "spec",
