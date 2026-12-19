@@ -9,6 +9,8 @@ elif METHOD == "vector":
     from vector_search import search_products
 elif METHOD == "hybrid":
     from hybrid_search import search_products
+elif METHOD == "rerank":
+    from rerank_search import search_products
 else:
     raise SystemExit(f"unknown method: {METHOD}")
 
