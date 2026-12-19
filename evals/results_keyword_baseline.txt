@@ -1,4 +1,5 @@
-﻿PER QUESTION
+﻿METHOD: keyword
+PER QUESTION
   q01 | spec        | rank: 1 | Which HP memory card is 32GB?
   q02 | spec        | rank: 1 | Which Samsung 5G smartphone has a 6000mAh battery and comes 
   q03 | spec        | rank: 1 | Which 65-inch Sony Bravia 4K Google TV is available in the c
@@ -7,7 +8,6 @@
   q06 | descriptive | rank: 3 | a smartwatch with a big display and lots of sports modes
   q07 | spec        | rank: 1 | which 65W USB C to C cables are 2 meters long?
   q08 | descriptive | rank: 1 | replacement remote for a Fire TV Stick that has voice contro
-  q09 | spec        | rank: 9 | cheapest micro USB cable in the catalog
   q10 | spec        | rank: 1 | Samsung Galaxy M33 5G phone with 8GB RAM
   q11 | review      | rank: miss (not in top 10) | TV where a buyer said the installation technician arrived dr
   q12 | spec        | rank: 4 | a 32 inch TV that doesn't come with a table stand in the box
@@ -29,13 +29,13 @@
   q29 | descriptive | rank: 1 | a 3.5mm splitter cable to connect a mobile headset with mic 
   q30 | descriptive | rank: 1 | Bluetooth audio transmitter and receiver with a small LCD sc
 
-OVERALL  n = 29
-  hit@5: 0.79   MRR: 0.74
+OVERALL  n = 28
+  hit@5: 0.82   MRR: 0.76
 
 BY TYPE
   descriptive n=11  hit@5: 0.91   MRR: 0.86
   review      n=6   hit@5: 0.50   MRR: 0.42
-  spec        n=12  hit@5: 0.83   MRR: 0.79
+  spec        n=11  hit@5: 0.91   MRR: 0.86
 
 UNANSWERABLE (not scored)
   q26 which 50-inch 4K TV has 60W speakers and a 3-year warranty?
