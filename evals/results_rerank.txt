@@ -1,0 +1,44 @@
+﻿METHOD: rerank
+PER QUESTION
+  q01 | spec        | rank: 1 | Which HP memory card is 32GB?
+  q02 | spec        | rank: 3 | Which Samsung 5G smartphone has a 6000mAh battery and comes 
+  q03 | spec        | rank: 1 | Which 65-inch Sony Bravia 4K Google TV is available in the c
+  q04 | spec        | rank: 1 | Which Fire-Boltt smartwatch has a 1.96-inch display and 123 
+  q05 | spec        | rank: 1 | Which MI power bank offers 20000mAh capacity with 18W fast c
+  q06 | descriptive | rank: 2 | a smartwatch with a big display and lots of sports modes
+  q07 | spec        | rank: 3 | which 65W USB C to C cables are 2 meters long?
+  q08 | descriptive | rank: 1 | replacement remote for a Fire TV Stick that has voice contro
+  q10 | spec        | rank: 1 | Samsung Galaxy M33 5G phone with 8GB RAM
+  q11 | review      | rank: 1 | TV where a buyer said the installation technician arrived dr
+  q12 | spec        | rank: 1 | a 32 inch TV that doesn't come with a table stand in the box
+  q13 | review      | rank: 2 | wireless USB adapter that buyers say works out of the box on
+  q14 | review      | rank: 1 | phone where a reviewer warned not to install the August secu
+  q15 | spec        | rank: 1 | which 43 inch TV has a 30W speaker setup and Dolby Vision?
+  q16 | descriptive | rank: 1 | a short 25cm braided USB-C cable for a power bank
+  q17 | descriptive | rank: 1 | protective silicone cover for a Fire TV Stick remote that gl
+  q18 | review      | rank: 1 | cable where a buyer found green fungus inside the connector
+  q19 | descriptive | rank: 1 | a 10000mAh power bank that fits in your pocket and charges a
+  q20 | spec        | rank: 1 | which keypad phone comes in rose gold and has wireless FM wi
+  q21 | descriptive | rank: 2 | an HDMI cable long enough to run 10 meters across a room
+  q22 | review      | rank: 1 | smartwatch where a user complained it kept restarting whenev
+  q23 | review      | rank: miss (not in top 10) | budget smartphone under 8000 rupees that reviewers recommend
+  q24 | descriptive | rank: 1 | a floor standing tower speaker with an LED display and FM ra
+  q25 | descriptive | rank: 1 | car phone mount that clips onto the AC air vent instead of s
+  q27 | descriptive | rank: 1 | iPad stylus pen that turns on and off by double tapping the 
+  q28 | spec        | rank: 2 | tempered glass screen protector for iPhone 14 Pro Max with a
+  q29 | descriptive | rank: 1 | a 3.5mm splitter cable to connect a mobile headset with mic 
+  q30 | descriptive | rank: 1 | Bluetooth audio transmitter and receiver with a small LCD sc
+
+OVERALL  n = 28
+  hit@5: 0.96   MRR: 0.85
+
+BY TYPE
+  descriptive n=11  hit@5: 1.00   MRR: 0.91
+  review      n=6   hit@5: 0.83   MRR: 0.75
+  spec        n=11  hit@5: 1.00   MRR: 0.83
+
+UNANSWERABLE (not scored)
+  q26 which 50-inch 4K TV has 60W speakers and a 3-year warranty?
+     2.68 | B09PLD9TCD | Kodak 126 cm (50 inches) Bezel-Less Design Series 
+     2.60 | B0B3MMYHYW | OnePlus 126 cm (50 inches) Y Series 4K Ultra HD Sm
+     2.42 | B08Y55LPBF | Redmi 126 cm (50 inches) 4K Ultra HD Android Smart
