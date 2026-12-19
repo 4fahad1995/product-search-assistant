@@ -6,6 +6,7 @@ Lib/
 Include/
 pyvenv.cfg
 share
+scratch_*.py
 *.duckdb
 *.duckdb.wal
 __pycache__/

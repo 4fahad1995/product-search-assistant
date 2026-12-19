@@ -1,6 +1,14 @@
 import json
 from pathlib import Path
-from keyword_search import search_products
+import sys
+
+METHOD = sys.argv[1] if len(sys.argv) > 1 else "keyword"
+if METHOD == "keyword":
+    from keyword_search import search_products
+elif METHOD == "vector":
+    from vector_search import search_products
+else:
+    raise SystemExit(f"unknown method: {METHOD}")
 
 BASE_DIR = Path(__file__).resolve().parent
 QUESTIONS_PATH = BASE_DIR / "evals" / "retrieval_questions.json"
@@ -9,6 +17,7 @@ TOP_K = 10   # how deep we look for the correct product (used for MRR)
 questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
 ids = [q["id"] for q in questions]
 assert len(ids) == len(set(ids)), "duplicate question ids"
+print("METHOD:", METHOD)
 
 answerable = [q for q in questions if q["correct_product_ids"]]
 unanswerable = [q for q in questions if not q["correct_product_ids"]]
