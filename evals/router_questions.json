@@ -1,9 +1,86 @@
 [
   {
-    "id": "q09",
-    "question": "cheapest micro USB cable in the catalog",
-    "type": "sql",
-    "correct_product_ids": ["B0B3MQXNFB"],
-    "note": "sort by price, belongs to the SQL agent, not text search"
+    "id": "r01",
+    "question": "how many products have a rating of 4.5 or higher?",
+    "route": "sql",
+    "expected_answer": "96",
+    "note": "Counted rows with rating >= 4.5 in the products table: 96."
+  },
+  {
+    "id": "r02",
+    "question": "what is the highest discounted price in the Home&Kitchen category?",
+    "route": "sql",
+    "expected_answer": "42990",
+    "note": "Highest discounted_price among Home&Kitchen rows is 42990."
+  },
+  {
+    "id": "r03",
+    "question": "what is the highest discount percentage in the catalog?",
+    "route": "sql",
+    "expected_answer": "94",
+    "note": "Highest discount_percentage in the whole table is 94.0. Asking for the maximum avoids ties."
+  },
+  {
+    "id": "r04",
+    "question": "how many USB cables are listed in the catalog?",
+    "route": "sql",
+    "expected_answer": "161",
+    "note": "Rows with sub_category = 'USBCables': 161. The agent might count by product name instead, so score the route first and the number second."
+  },
+  {
+    "id": "r05",
+    "question": "a power bank with 20000mAh capacity",
+    "route": "search",
+    "correct_product_ids": ["B08HF4W2CT", "B07RD611Z8", "B08HV83HL3", "B08JW1GVS7"],
+    "note": "Power banks with 20000 or 20,000 in the name or description: 4 products. The number is in the text, so this is a search question."
+  },
+  {
+    "id": "r06",
+    "question": "a 3-in-1 charging cable rated for 60W or 3A fast charging",
+    "route": "search",
+    "correct_product_ids": ["B08N1WL9XW", "B07XJYYH7L", "B0B4DT8MKT"],
+    "note": "3-in-1 cables whose name or description says 3A: 3 products. B0B5F3YZY4 was left out: it is a 66W cable and only mentions 3A as a note about the charger."
+  },
+  {
+    "id": "r07",
+    "question": "a room heater where a buyer noticed it had fewer fins than the packaging claimed",
+    "route": "search",
+    "correct_product_ids": ["B08MZNT7GP"],
+    "note": "A review of the Havells 13-fin heater says it has only 11 fins."
+  },
+  {
+    "id": "r08",
+    "question": "a slow juice extractor that crushes whole apples and oranges without creating foam",
+    "route": "search",
+    "correct_product_ids": ["B07R679HTT"],
+    "note": "AGARO Imperial Slow Juicer, found by reading its listing."
+  },
+  {
+    "id": "r09",
+    "question": "a handheld coffee frother under 300 rupees",
+    "route": "both",
+    "correct_product_ids": ["B098T9CJVQ", "B09X5HD5T1", "B09LMMFW3S", "B0B4KPCBSH", "B07GXPDLYQ", "B0BPCJM7TB", "B0BQ3K23Y1"],
+    "note": "Frothers with discounted_price under 300: 7 products, checked by name. Frothers priced 375 and above were left out."
+  },
+  {
+    "id": "r10",
+    "question": "a 5G smartphone under 15000 rupees",
+    "route": "both",
+    "correct_product_ids": ["B0B4F3QNDM", "B0B4F5L738", "B0B4F1YC3J", "B0B4F4QZ1H", "B0BBFJ9M3X", "B0BBFJLP21"],
+    "note": "Smartphones with 5G as a whole word in the name and a price under 15000: 6 products (Galaxy M13 5G and Redmi 11 Prime 5G variants)."
+  },
+  {
+    "id": "r11",
+    "question": "a portable smoothie blender bottle under 700 rupees",
+    "route": "both",
+    "correct_product_ids": ["B0BNQMF152", "B0BNDGL26T", "B08TT63N58", "B0BL3R4RGS", "B0BFBNXS94"],
+    "note": "Portable bottle blenders priced under 700: 5 products. The first version also asked for a rating above 4.0, but no product under 1000 qualified, so I dropped the rating condition."
+  },
+  {
+    "id": "r12",
+    "question": "a USB Wi-Fi adapter for a desktop PC under 500 rupees",
+    "route": "both",
+    "correct_product_ids": ["B09LHXNZLR", "B08G43CCLC", "B0141EZMAI", "B093QCY6YJ", "B008IFXQFU"],
+    "note": "USB Wi-Fi adapters under 500: 5 products. A Bluetooth dongle that matched the filter was left out."
   }
 ]
