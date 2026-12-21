@@ -1,0 +1,22 @@
+﻿r01 | expected sql    | got sql    | route OK  | result OK  | 11.0s
+r02 | expected sql    | got sql    | route OK  | result OK  | 32.5s
+r03 | expected sql    | got sql    | route OK  | result OK  | 9.6s
+r04 | expected sql    | got sql    | route OK  | result OK  | 49.3s
+r05 | expected search | got search | route OK  | result OK  | 7.9s
+r06 | expected search | got search | route OK  | result MISS | 11.4s
+r07 | expected search | got search | route OK  | result OK  | 13.2s
+r08 | expected search | got search | route OK  | result OK  | 4.9s
+r09 | expected both   | got both   | route OK  | result OK  | 48.6s
+r10 | expected both   | got both   | route OK  | result OK  | 33.7s
+r11 | expected both   | got both   | route OK  | result OK  | 39.2s
+r12 | expected both   | got both   | route OK  | result OK  | 44.4s
+
+ROUTING: correct 12 of 12
+RESULTS: correct 11 of 12 (sql: number matches; search and both: a correct product in the top 5)
+
+BY EXPECTED ROUTE
+  sql    n=4 | routed right: 4 | result right: 4
+  search n=4 | routed right: 4 | result right: 3
+  both   n=4 | routed right: 4 | result right: 4
+
+seconds per question: min 4.9 max 49.3
