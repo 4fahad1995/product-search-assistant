@@ -17,6 +17,7 @@ MAX_ATTEMPTS = 3
 RETRYABLE = ("429", "502", "503", "504")   # temporary API errors
 
 llm = ChatNVIDIA(model=MODEL, temperature=0, max_completion_tokens=4096)
+llm_long = ChatNVIDIA(model=MODEL, temperature=0, max_completion_tokens=8192)
 
 
 def call_llm(messages, attempts=3):
@@ -24,6 +25,10 @@ def call_llm(messages, attempts=3):
         try:
             response = llm.invoke(messages)
             text = (response.content or "").strip()
+            if not text and response.response_metadata.get("finish_reason") == "length":
+                # the model used its whole output budget thinking: try once more with a bigger one
+                response = llm_long.invoke(messages)
+                text = (response.content or "").strip()
             if not text:
                 reason = response.response_metadata.get("finish_reason")
                 raise RuntimeError(f"Empty answer from {MODEL} (finish_reason={reason})")

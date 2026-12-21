@@ -137,6 +137,11 @@ def answer_question(question, method="hybrid", k=TOP_K, results=None):
     ]
     response = call_llm(llm, messages)
     answer = (response.content or "").strip()
+    if not answer and response.response_metadata.get("finish_reason") == "length":
+        # the model used its whole output budget thinking: try once more with a bigger one
+        llm_long = ChatNVIDIA(model=LLM_MODEL, temperature=0, max_completion_tokens=8192)
+        response = call_llm(llm_long, messages)
+        answer = (response.content or "").strip()
     if not answer:
         reason = response.response_metadata.get("finish_reason")
         raise RuntimeError(

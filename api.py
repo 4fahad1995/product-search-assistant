@@ -78,7 +78,7 @@ def ask(request: AskRequest):
         "route": result["route"],
         "answer": result["answer"],
         "degraded": degraded,
-        "message": ("The answer model is unavailable, so these are only the closest text matches. "
+        "message": ("The answer could not be generated (the model failed or ran out of its output limit), so these are only the closest text matches. "
                     "Limits in the question, such as a price or rating, were NOT applied, "
                     "and counts or prices cannot be answered in this mode.") if degraded else None,
         "sql": result["sql"],
