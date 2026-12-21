@@ -15,7 +15,8 @@ else:
     raise SystemExit(f"unknown method: {METHOD}")
 
 BASE_DIR = Path(__file__).resolve().parent
-QUESTIONS_PATH = BASE_DIR / "evals" / "retrieval_questions.json"
+QUESTIONS_FILE = sys.argv[2] if len(sys.argv) > 2 else "retrieval_questions.json"
+QUESTIONS_PATH = BASE_DIR / "evals" / QUESTIONS_FILE
 TOP_K = 10   # how deep we look for the correct product (used for MRR)
 
 questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
