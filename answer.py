@@ -122,8 +122,9 @@ def find_citations(text):
     return found
 
 
-def answer_question(question, method="hybrid", k=TOP_K):
-    results = get_search(method)(question, k=k)
+def answer_question(question, method="hybrid", k=TOP_K, results=None):
+    if results is None:
+        results = get_search(method)(question, k=k)
     facts = get_facts([r["product_id"] for r in results])
     question_vec = vs.model.encode(question, normalize_embeddings=True)
     kw_scores = ks.bm25.get_scores(ks.tokenize(question))
