@@ -2,6 +2,7 @@
 data/raw/
 data/clean/
 Scripts/
+logs/
 Lib/
 Include/
 pyvenv.cfg
@@ -9,6 +10,7 @@ share
 scratch_*.py
 *.duckdb
 *.duckdb.wal
+*.npz
 __pycache__/
 .venv*/
 .idea/
